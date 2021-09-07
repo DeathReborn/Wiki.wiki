@@ -72,7 +72,6 @@
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
 - [Pootis Weapon Rebalance (With Melee)](https://steamcommunity.com/sharedfiles/filedetails/?id=2581766674)
 - [[M60] M60 script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2250811485)
-- [Mutation Modes from Rayman1103's Mutation Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1724852385)
 - [Modern Firearms SFX](https://steamcommunity.com/sharedfiles/filedetails/?id=2055609842&searchtext=Modern+Firearms+SFX)
 
 ### ❌ Removal
