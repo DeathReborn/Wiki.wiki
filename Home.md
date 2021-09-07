@@ -1,3 +1,5 @@
+![Death Reborn Banner](https://raw.githubusercontent.com/DeathReborn/Artworks/main/brand/bannert.png)
+
 Welcome to the Death Reborn wiki! This wiki is for recording the changes made to Death Reborn.
 
 Death Reborn is the Left 4 Dead 2 modpack, focused on improving overall Left 4 Dead 2 experience while also keeping original atmosphere and performance in mind.
