@@ -17,5 +17,5 @@ Release name | Freeze date | Release date | Internal Codename | Note
 #### Death Reborn: Competitive Edition
 Release name | Freeze date | Release date | Internal Codename | Note
 ------------ | ------------- | ------------- | ------------- | -------------
-1 | N/A | August 30, 2021 | [Crimson Moon](https://en.wikipedia.org/wiki/Lunar_eclipse) | -
+1 | N/A | August 30, 2021 | N/A | -
 2 | September 23, 2021 | September 30, 2021 | [PCI](https://www.youtube.com/c/noa1mbot) Apocalypse | -
