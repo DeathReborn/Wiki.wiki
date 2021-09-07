@@ -12,7 +12,7 @@ Release name | Freeze date | Release date | Internal Codename | Note
 5.1 | N/A | August 20, 2021 | [The Alternate Route](https://www.newgrounds.com/audio/listen/11245) | -
 5.2 | N/A | August 22, 2021 | [Endless Eight](https://haruhi.fandom.com/wiki/Endless_Eight) | -
 6 | September 23, 2021 | September 30, 2021 | [Time Paradox](https://en.wikipedia.org/wiki/Temporal_paradox) | Former internal codename was "Michi Gunner" but changed it to current
-7 | September 15, 2021 | October 22, 2021 | [The Omen](https://en.wikipedia.org/wiki/The_Omen) | Halloween release
+7 | October 15, 2021 | October 22, 2021 | [The Omen](https://en.wikipedia.org/wiki/The_Omen) | Halloween release
 
 #### Death Reborn: Competitive Edition
 Release name | Freeze date | Release date | Internal Codename | Note
