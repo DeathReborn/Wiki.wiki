@@ -53,7 +53,7 @@
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
 - [Coming Storm Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1093874215)
 - [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
-- [Soft Morning Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095775335)
+- [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
 - [Early Evening - The Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923070438)
 - [Breaths of Fall - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2404325918)
 - [Midnight Tranquility - Beldurra Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1226791250)
