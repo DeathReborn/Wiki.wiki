@@ -6,7 +6,7 @@
 - **New Special Infected changes.** Now it will be more creepier than usual. (Note that not all models has been replaced since mod author is working hard on new SI Textures, so more SI textures will be added through minor updates)
 - **Small weapon balance changes.** You may or may not be noticeable that much.
 - **Both L4D1(Including Sacrifice Tank model) and L4D2 infected model will be mixed to all campaigns.** It is no longer forced by game anymore! And now we destroyed this meaningless limit.
-- **New firearms(Except CS:S weapons), death(L4D campaigns only) and saferoom sounds.**
+- **New death(L4D campaigns only) and saferoom sound effects.**
 - **Removal of several new sound effects by Frawzy** due to bug with static noises and original author's inactivity.
 - **Now alarm cars and objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored!
 - **The Last Stand cut contents are back.**
@@ -72,7 +72,7 @@
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
 - [Pootis Weapon Rebalance (With Melee)](https://steamcommunity.com/sharedfiles/filedetails/?id=2581766674)
 - [[M60] M60 script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2250811485)
-- [Modern Firearms SFX](https://steamcommunity.com/sharedfiles/filedetails/?id=2055609842&searchtext=Modern+Firearms+SFX)
+- [The Last Stand Big Reward Sound Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2246218922)
 
 ### ❌ Removal
 - [Pipebomb RNG addon (requires base mod!)](https://steamcommunity.com/sharedfiles/filedetails/?id=567113162)
