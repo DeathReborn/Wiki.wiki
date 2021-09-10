@@ -1,7 +1,7 @@
 **WARNING: The following changes are not confirmed yet. It can be changed at any time.**
 # Death Reborn
 ## Highlights
-- **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
+- **New color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
 - **New Special Infected changes.** Now it will be more creepier than usual. (Note that not all models has been replaced since mod author is working hard on new SI Textures, so more SI textures will be added through minor updates)
 - **Small weapon balance changes.** You may or may not be noticeable that much.
@@ -10,6 +10,7 @@
 - **Removal of several new sound effects by Frawzy** due to bug with static noises and original author's inactivity.
 - **Now alarm cars and objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored!
 - **The Last Stand cut contents are back.**
+- **Crosshair mods are now optional mod and can be selected freely.** You can choose your favorite crosshair in this [collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2596976342).
 - Helicopter sound on Dead Center intro are reduced for a little bit :)
 - New weapon animations for some of weapons
 - And more visual changes and fixes
@@ -44,22 +45,20 @@
 - [LEFT 4 DEAD: 2007 Style Death Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2279553080)
 - [Midnight - No Mercy Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923073208)
 - [Serene Lazuli - Crash Course Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2410219001)
-- [Ultra Blue - Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1941730693)
+- [Cobalt Sky Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1192112008)
 - [Sapphire Night Dead Air Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1098014622)
 - [Autumn Air Blood Harvest Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1099944288)
 - [Air of Dread Sacrifice Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1194182635)
-- [Steel Blue Nocturne - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2375340077)
-- [Dog Day Afternoon Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1092270282)
+- [Azure Night - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2373373116)
+- [Morning - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921799030)
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
 - [Coming Storm Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1093874215)
 - [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
 - [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
-- [Early Evening - The Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923070438)
-- [Breaths of Fall - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2404325918)
+- [Blue Skies Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1097812105)
+- [Brisk Morning - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2401745270)
 - [Midnight Tranquility - Beldurra Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1226791250)
 - [Rose Sunrise - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435968237)
-- [Informal Skyboxes](https://steamcommunity.com/workshop/filedetails/?id=121090376)
-- [Informal Skyboxes (Support Last Stand)](https://steamcommunity.com/sharedfiles/filedetails/?id=2414438653)
 - [Menu UI Update - No Steam Group Servers, Alternate Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295588673)
 - [Urban Parkour (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2359502768)
 - [Decay (L4D2 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2443599734)
