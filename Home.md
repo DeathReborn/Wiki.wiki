@@ -1,4 +1,4 @@
-![Death Reborn Banner](https://raw.githubusercontent.com/DeathReborn/Artworks/main/brand/banner.png)
+![Death Reborn Banner](https://raw.githubusercontent.com/DeathReborn/Artworks/main/low/brand/banner.png)
 
 Welcome to the Death Reborn wiki! This wiki is for recording the changes made to Death Reborn.
 
