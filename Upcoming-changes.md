@@ -1,4 +1,3 @@
-**WARNING: The following changes are not confirmed yet. It can be changed at any time.**
 # Death Reborn
 ## Highlights
 - **New color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
