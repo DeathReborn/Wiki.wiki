@@ -74,6 +74,7 @@
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
 - [The Last Stand Big Reward Sound Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2246218922)
 - [Quieter Dead Air Plane](https://steamcommunity.com/sharedfiles/filedetails/?id=219014692)
+- [Witch Eyes' Glowing Trail](https://steamcommunity.com/sharedfiles/filedetails/?id=2586879415)
 
 ### ❌ Removal
 - [Pipebomb RNG addon (requires base mod!)](https://steamcommunity.com/sharedfiles/filedetails/?id=567113162)
