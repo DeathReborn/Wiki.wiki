@@ -4,13 +4,16 @@
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
 - **New Special Infected changes.** Now it will be more creepier than usual. (Note that not all models has been replaced since mod author is working hard on new SI Textures, so more SI textures will be added through minor updates)
 - **Both L4D1(Including Sacrifice Tank model) and L4D2 infected model will be mixed to all campaigns.** It is no longer forced by game anymore! And now we destroyed this meaningless limit.
-- **New death(L4D campaigns only) and saferoom sound effects.**
+- **New death sound(L4D campaigns only) and saferoom sound effects.**
 - **Removal of several new sound effects by Frawzy** due to bug with static noises and original author's inactivity.
-- **Now alarm cars and objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored!
+- **Now alarm cars, doors, objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored! This does not work in the addon campaigns.
 - **The Last Stand cut contents are back.**
 - **Crosshair mods are now optional mod and can be selected freely.** You can choose your favorite crosshair in this [collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2596976342).
 - **Rayman's Mutation Mod support is removed.**
-- Helicopter sound on Dead Center intro/Dead Air plane/pumping sound volume is reduced for a little bit :)
+- **Saferoom Door Spam prevention mechanics are changed.** Now door will be stuck after opening instead of door being destroyed, just like usual L4D2 mechanics (After opening the door you cannot close it again)
+- **Shortcut exploits are now fixed and no longer possible.** For example, climbing up above destroyed plane on Swamp Fever will no longer be possible.
+- ****
+- Helicopter sound on Dead Center intro/Dead Air plane, pumping sound volume is reduced for a little bit :)
 - New weapon animations for some of weapons
 - And more visual changes and fixes
  
@@ -51,7 +54,7 @@
 - [Evening - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921805218)
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
 - [Morning - Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921826688)
-- [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
+- [Morning - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921837867)
 - [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
 - [Blue Skies Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1097812105)
 - [Brisk Morning - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2401745270)
@@ -99,6 +102,7 @@
 - [Survivor Ragdolls (Global)](https://steamcommunity.com/sharedfiles/filedetails/?id=1932686022)
 - [Take, Swap, Give Bot item plus Stagger + Drop weapon "ALL IN ONE", Part of RWA Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2267497761)
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
+- [Saferoom door spam protection](https://steamcommunity.com/sharedfiles/filedetails/?id=2505384230)
 
 # Death Reborn: Competitive Edition 2
 ## Mod list changes
