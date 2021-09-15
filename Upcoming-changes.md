@@ -1,4 +1,4 @@
-# Death Reborn
+# Death Reborn 6
 ## Highlights
 - **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
@@ -98,13 +98,13 @@
 - [Enhanced Audio](https://steamcommunity.com/sharedfiles/filedetails/?id=498245165)
 - [Survivor Ragdolls (Global)](https://steamcommunity.com/sharedfiles/filedetails/?id=1932686022)
 - [Take, Swap, Give Bot item plus Stagger + Drop weapon "ALL IN ONE", Part of RWA Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2267497761)
+- [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
 
 # Death Reborn: Competitive Edition
 ## Mod list changes
 ### ➕ Additions
 - [Improved-Common Infected Gibs](https://steamcommunity.com/sharedfiles/filedetails/?id=2176722919)
 - [No Cheap Water](https://steamcommunity.com/sharedfiles/filedetails/?id=2575878115)
-- [Particle Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1473567391)
 - [Cinematic Lighting Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
 - [Enhanced Blood Splatter Overlay](https://steamcommunity.com/sharedfiles/filedetails/?id=710194284)
 - [Alternative UI Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2301244156)
@@ -117,21 +117,23 @@
 - [Fix watersplash_001a_refract console error](https://steamcommunity.com/sharedfiles/filedetails/?id=2591419085)
 - [Midnight - No Mercy Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923073208)
 - [Serene Lazuli - Crash Course Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2410219001)
-- [Cobalt Sky Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1192112008)
-- [Sapphire Night Dead Air Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1098014622)
+- [Ultra Blue - Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1941730693)
+- [Inferno (Dark) - Dead Air Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923076832)
 - [Autumn Air Blood Harvest Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1099944288)
 - [Air of Dread Sacrifice Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1194182635)
-- [Azure Night - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2373373116)
+- [Steel Blue Nocturne - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2375340077)
 - [Morning - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921799030)
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
-- [Coming Storm Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1093874215)
+- [Morning - Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921826688)
 - [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
-- [Soft Morning Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095775335)
-- [Evening - The Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923072149)
-- [Breaths of Fall - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2404325918)
+- [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
+- [Blue Skies Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1097812105)
+- [Brisk Morning - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2401745270)
 - [Midnight Tranquility - Beldurra Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1226791250)
 - [Rose Sunrise - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435968237)
-- [Skybox Unity Max](https://steamcommunity.com/sharedfiles/filedetails/?id=2593288614)
+- [Informal Skyboxes](https://steamcommunity.com/sharedfiles/filedetails/?id=121090376)
+- [Informal Skyboxes (Support Last Stand)](https://steamcommunity.com/sharedfiles/filedetails/?id=2414438653)
+- [Quieter Dead Air Plane](https://steamcommunity.com/sharedfiles/filedetails/?id=219014692)
 
 ### ❌ Removal
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
