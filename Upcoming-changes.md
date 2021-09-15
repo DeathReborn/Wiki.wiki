@@ -1,16 +1,16 @@
 # Death Reborn
 ## Highlights
-- **New color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
+- **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
 - **New Special Infected changes.** Now it will be more creepier than usual. (Note that not all models has been replaced since mod author is working hard on new SI Textures, so more SI textures will be added through minor updates)
-- **Small weapon balance changes.** You may or may not be noticeable that much.
 - **Both L4D1(Including Sacrifice Tank model) and L4D2 infected model will be mixed to all campaigns.** It is no longer forced by game anymore! And now we destroyed this meaningless limit.
 - **New death(L4D campaigns only) and saferoom sound effects.**
 - **Removal of several new sound effects by Frawzy** due to bug with static noises and original author's inactivity.
 - **Now alarm cars and objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored!
 - **The Last Stand cut contents are back.**
 - **Crosshair mods are now optional mod and can be selected freely.** You can choose your favorite crosshair in this [collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2596976342).
-- Helicopter sound on Dead Center intro are reduced for a little bit :)
+- **Rayman's Mutation Mod support is removed.**
+- Helicopter sound on Dead Center intro/Dead Air plane/pumping sound volume is reduced for a little bit :)
 - New weapon animations for some of weapons
 - And more visual changes and fixes
  
@@ -19,9 +19,8 @@
 - [Improved-Common Infected Gibs](https://steamcommunity.com/sharedfiles/filedetails/?id=2176722919)
 - [Last Stand Finale Restored (+Music Improvements)](https://steamcommunity.com/sharedfiles/filedetails/?id=2424266454)
 - [No Cheap Water](https://steamcommunity.com/sharedfiles/filedetails/?id=2575878115)
-- [Particle Overhaul Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1473567391)
 - [HD-Muzzleflashes](https://steamcommunity.com/sharedfiles/filedetails/?id=2166905333)
-- [Cinematic Lighting Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
+- [HD-General Particles & Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=2169358180)
 - [Enhanced Blood Splatter Overlay](https://steamcommunity.com/sharedfiles/filedetails/?id=710194284)
 - [Defibbable Survivor Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=2479851135)
 - [[Improved] Headshot Feedback Effect](https://steamcommunity.com/sharedfiles/filedetails/?id=2582265366)
@@ -44,20 +43,22 @@
 - [LEFT 4 DEAD: 2007 Style Death Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2279553080)
 - [Midnight - No Mercy Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923073208)
 - [Serene Lazuli - Crash Course Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2410219001)
-- [Cobalt Sky Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1192112008)
-- [Sapphire Night Dead Air Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1098014622)
+- [Ultra Blue - Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1941730693)
+- [Inferno (Dark) - Dead Air Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923076832)
 - [Autumn Air Blood Harvest Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1099944288)
 - [Air of Dread Sacrifice Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1194182635)
-- [Azure Night - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2373373116)
+- [Steel Blue Nocturne - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2375340077)
 - [Morning - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921799030)
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
-- [Coming Storm Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1093874215)
+- [Morning - Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921826688)
 - [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
 - [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
 - [Blue Skies Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1097812105)
 - [Brisk Morning - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2401745270)
 - [Midnight Tranquility - Beldurra Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1226791250)
 - [Rose Sunrise - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435968237)
+- [Informal Skyboxes](https://steamcommunity.com/sharedfiles/filedetails/?id=121090376)
+- [Informal Skyboxes (Support Last Stand)](https://steamcommunity.com/sharedfiles/filedetails/?id=2414438653)
 - [Menu UI Update - No Steam Group Servers, Alternate Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295588673)
 - [Urban Parkour (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2359502768)
 - [Decay (L4D2 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2443599734)
@@ -67,11 +68,12 @@
 - [Overgrown (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2385231044)
 - [Bulldozer (Charger)](https://steamcommunity.com/sharedfiles/filedetails/?id=2484251179)
 - [Ambush (L4D2 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2537166696)
+- [Flash Golem (The Sacrifice Campaign Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2419679406)
+- [Poison (Witch)](https://steamcommunity.com/sharedfiles/filedetails/?id=2461878963)
 - [RNG L4D1 SI Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2484822104)
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
-- [Pootis Weapon Rebalance (With Melee)](https://steamcommunity.com/sharedfiles/filedetails/?id=2581766674)
-- [[M60] M60 script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2250811485)
 - [The Last Stand Big Reward Sound Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2246218922)
+- [Quieter Dead Air Plane](https://steamcommunity.com/sharedfiles/filedetails/?id=219014692)
 
 ### ❌ Removal
 - [Pipebomb RNG addon (requires base mod!)](https://steamcommunity.com/sharedfiles/filedetails/?id=567113162)
@@ -79,21 +81,23 @@
 - [New Tips & Tricks](https://steamcommunity.com/sharedfiles/filedetails/?id=806559611)
 - [Rayman1103's Mutation Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=121070254)
 - [Menu UI Update with Rayman's Mod Support - No Groups, Alternative Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295594092)
+- [Cinematic Lightning Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
+- [Tank_Traincar Normal Map Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2484635385)
+- [Improved Witch Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=673334689)
 - [The Last Stand Tank Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2246062619)
 - [The Last Stand Tank Theme Alternate Version](https://steamcommunity.com/sharedfiles/filedetails/?id=2246069155)
+- [Skin On Our Teeth - Triple Mix (L4D1 Version)](https://steamcommunity.com/sharedfiles/filedetails/?id=1826236585)
+- [Skin On Our Teeth - Triple Mix (L4D2 Version)](https://steamcommunity.com/sharedfiles/filedetails/?id=1826259370)
 - [[OBSOLETE] Gascan Physics Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2431009305)
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
 - [A-10 Thunderbolt](https://steamcommunity.com/sharedfiles/filedetails/?id=515745167)
 - [Distinct Ammo Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=1347619094)
 - [New UI Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=634277460)
 - [Melee Crosshair Removal](https://steamcommunity.com/sharedfiles/filedetails/?id=121725116)
-- [[AWP] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350842169)
-- [[Scout] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350852600)
 - [[Deagle] 7-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2254045132)
-- [Shell Casings | FX - Sounds [TLS Update]](https://steamcommunity.com/sharedfiles/filedetails/?id=2324346358)
-- [Third Person Shotgun Sound Fix (Last Stand Update)](https://steamcommunity.com/sharedfiles/filedetails/?id=2263644883)
 - [Enhanced Audio](https://steamcommunity.com/sharedfiles/filedetails/?id=498245165)
 - [Survivor Ragdolls (Global)](https://steamcommunity.com/sharedfiles/filedetails/?id=1932686022)
+- [Take, Swap, Give Bot item plus Stagger + Drop weapon "ALL IN ONE", Part of RWA Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2267497761)
 
 # Death Reborn: Competitive Edition
 ## Mod list changes
