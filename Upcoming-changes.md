@@ -12,7 +12,6 @@
 - **Rayman's Mutation Mod support is removed.**
 - **Saferoom Door Spam prevention mechanics are changed.** Now door will be stuck after opening instead of door being destroyed, just like usual L4D2 mechanics (After opening the door you cannot close it again)
 - **Shortcut exploits are now fixed and no longer possible.** For example, climbing up above destroyed plane on Swamp Fever will no longer be possible.
-- ****
 - Helicopter sound on Dead Center intro/Dead Air plane, pumping sound volume is reduced for a little bit :)
 - New weapon animations for some of weapons
 - And more visual changes and fixes
