@@ -100,7 +100,7 @@
 - [Take, Swap, Give Bot item plus Stagger + Drop weapon "ALL IN ONE", Part of RWA Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2267497761)
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
 
-# Death Reborn: Competitive Edition
+# Death Reborn: Competitive Edition 2
 ## Mod list changes
 ### ➕ Additions
 - [Improved-Common Infected Gibs](https://steamcommunity.com/sharedfiles/filedetails/?id=2176722919)
