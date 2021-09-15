@@ -58,7 +58,7 @@
 - [Morning - Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921826688)
 - [Morning - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921837867)
 - [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
-- [Blue Skies Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1097812105)
+- [Early Evening - The Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923070438)
 - [Brisk Morning - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2401745270)
 - [Midnight Tranquility - Beldurra Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1226791250)
 - [Rose Sunrise - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435968237)
