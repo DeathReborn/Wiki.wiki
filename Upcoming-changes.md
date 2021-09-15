@@ -48,7 +48,7 @@
 - [Autumn Air Blood Harvest Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1099944288)
 - [Air of Dread Sacrifice Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1194182635)
 - [Steel Blue Nocturne - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2375340077)
-- [Morning - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921799030)
+- [Evening - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921805218)
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
 - [Morning - Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921826688)
 - [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
@@ -74,7 +74,6 @@
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
 - [The Last Stand Big Reward Sound Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2246218922)
 - [Quieter Dead Air Plane](https://steamcommunity.com/sharedfiles/filedetails/?id=219014692)
-- [Witch Eyes' Glowing Trail](https://steamcommunity.com/sharedfiles/filedetails/?id=2586879415)
 
 ### ❌ Removal
 - [Pipebomb RNG addon (requires base mod!)](https://steamcommunity.com/sharedfiles/filedetails/?id=567113162)
