@@ -11,6 +11,7 @@
 - **Rayman's Mutation Mod support is removed.**
 - **Saferoom Door Spam prevention mechanics are changed.** Now door will be stuck after opening instead of door being destroyed, just like usual L4D2 mechanics (After opening the door you cannot close it again)
 - **Shortcut exploits are now fixed and no longer possible.** For example, climbing up above destroyed plane on Swamp Fever will no longer be possible.
+- **New loading screen** by SashaDudeRUS
 - New weapon animations for some of weapons
 - And more visual changes and fixes
  
@@ -31,6 +32,8 @@
 - [HD-General Particles & Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=2169358180)
 - [Improved-Common Infected Gibs](https://steamcommunity.com/sharedfiles/filedetails/?id=2176722919)
 - [Last Stand Finale Restored (+Music Improvements)](https://steamcommunity.com/sharedfiles/filedetails/?id=2424266454)
+- [Left 4 Dead 2 - New Loading Screens 2021 Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2606627177)
+- [L4D1 Loading Screens - REMAKE 4K (Posters)](https://steamcommunity.com/sharedfiles/filedetails/?id=2249423997)
 - [L4D/2: Creepier Level End Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2294479465)
 - [LEFT 4 DEAD: 2007 Style Death Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2279553080)
 - [Menu UI Update - No Steam Group Servers, Alternate Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295588673)
@@ -83,6 +86,8 @@
 - [Distinct Ammo Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=1347619094)
 - [Improved Witch Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=673334689)
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
+- [Low's L4D1 Loading Screens](https://steamcommunity.com/sharedfiles/filedetails/?id=2525550991)
+- [Low's L4D2 Loading Screens](https://steamcommunity.com/sharedfiles/filedetails/?id=2527410399)
 - [Menu UI Update with Rayman's Mod Support - No Groups, Alternative Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295594092)
 - [Melee Crosshair Removal](https://steamcommunity.com/sharedfiles/filedetails/?id=121725116)
 - [New Tips & Tricks](https://steamcommunity.com/sharedfiles/filedetails/?id=806559611)
