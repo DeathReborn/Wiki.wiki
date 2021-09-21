@@ -1,4 +1,5 @@
 # Death Reborn 6 "Dice of Destiny"
+**Note: This change is not fully confirmed.**
 ## Highlights
 - **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
@@ -11,6 +12,8 @@
 - **Rayman's Mutation Mod support is removed.**
 - **Saferoom Door Spam prevention mechanics are changed.** Now door will be stuck after opening instead of door being destroyed, just like usual L4D2 mechanics (After opening the door you cannot close it again)
 - **Shortcut exploits are now fixed and no longer possible.** For example, climbing up above destroyed plane on Swamp Fever will no longer be possible.
+- **Balance changing mods** has been moved to seperate optional collection
+- **Additional Exploit fixes and PvP enhancements** made by TLS Team
 - **New loading screen** by SashaDudeRUS
 - New weapon animations for some of weapons
 - And more visual changes and fixes
@@ -79,8 +82,10 @@
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
 
 ### ❌ Removal
+- [[AWP] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350842169)
 - [[Deagle] 7-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2254045132)
 - [[OBSOLETE] Gascan Physics Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2431009305)
+- [[Scout] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350852600)
 - [A-10 Thunderbolt](https://steamcommunity.com/sharedfiles/filedetails/?id=515745167)
 - [Cinematic Lightning Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
 - [Distinct Ammo Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=1347619094)
