@@ -7,10 +7,12 @@
 ## ✨ **Update Highlight**
 - Reverted to old HUD design
 - Bots will now pickup and deploy incendiary/explosive ammo again
+- Added missing dependency addon to the list (Thanks to [PoorPocketsMcNewHold](https://steamcommunity.com/id/P-M_c_N_e_w_h_o_l_d) for reporting this issue)
 
 ## Mod list changes
 ### ➕ Additions
 - [V.O LayerHUD Minimal Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=2351265759)
+- [Remastered L4D1 Colts](https://steamcommunity.com/sharedfiles/filedetails/?id=2251350293)
 
 ### ❌ Removal
 - [V.O LayerHUD Standard](https://steamcommunity.com/sharedfiles/filedetails/?id=2240132561)
