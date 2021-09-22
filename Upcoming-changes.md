@@ -3,7 +3,7 @@
 ## Highlights
 - **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
-- **New Special Infected texture.** Now it will be more creepier than usual. (Note that not all models has been replaced since mod author is working hard on new SI Textures, so more SI textures will be added through several minor updates)
+- **New Special Infected textures.** Now it will be more creepier than usual. (Note that not all textures has been replaced since author is working hard on new SI Textures, so more SI textures will be added through several minor updates. Currently L4D2 Boomer/Boomette, L4D2 Smoker, Spitter, Bride Witch textures are not available right now)
 - **Both L4D1(Including Sacrifice Tank model) and L4D2 infected model will be mixed to all campaigns.** It is no longer forced by game anymore! And now we destroyed this meaningless limit.
 - **New death sound(L4D campaigns only) and saferoom sound effects.**
 - **Now alarm cars, doors, objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored! This does not work in the addon campaigns.
