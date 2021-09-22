@@ -92,6 +92,7 @@
 - [Bullet (Shell Casing) | FX - Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2324346358)
 - [Cinematic Lightning Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
 - [Distinct Ammo Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=1347619094)
+- [Enhanced Audio](https://steamcommunity.com/sharedfiles/filedetails/?id=498245165)
 - [Improved Witch Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=673334689)
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
 - [Low's L4D1 Loading Screens](https://steamcommunity.com/sharedfiles/filedetails/?id=2525550991)
