@@ -2,6 +2,7 @@
 **Note: This change is not fully confirmed.**
 ## Highlights
 - **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
+- **New first expansion of Death Reborn will arrive alongside with this release!** Coming soon...
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
 - **New Special Infected textures.** Now it will be more creepier than usual. (Note that not all textures has been replaced since author is working hard on new SI Textures, so more SI textures will be added through several minor updates. Currently L4D2 Boomer/Boomette, L4D2 Smoker, Spitter, Bride Witch textures are not available right now)
 - **Both L4D1(Including Sacrifice Tank model) and L4D2 infected model will be mixed to all campaigns.** It is no longer forced by game anymore! And now we destroyed this meaningless limit.
@@ -88,6 +89,7 @@
 - [[OBSOLETE] Gascan Physics Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2431009305)
 - [[Scout] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350852600)
 - [A-10 Thunderbolt](https://steamcommunity.com/sharedfiles/filedetails/?id=515745167)
+- [Bullet (Shell Casing) | FX - Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2324346358)
 - [Cinematic Lightning Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
 - [Distinct Ammo Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=1347619094)
 - [Improved Witch Hair](https://steamcommunity.com/sharedfiles/filedetails/?id=673334689)
