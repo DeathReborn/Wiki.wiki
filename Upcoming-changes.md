@@ -12,6 +12,7 @@
 - **Crosshair mods are now optional mod and can be selected freely.** You can choose your favorite crosshair in this [collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2596976342).
 - **Rayman's Mutation Mod support is removed.**
 - **Saferoom Door Spam prevention mechanics are changed.** Now door will be stuck after opening instead of door being destroyed, just like usual L4D2 mechanics (After opening the door you cannot close it again)
+- **Now secondary weapon will be dropped upon death.** That means if you've been revived you will only have 1 pistol.
 - **Shortcut exploits are now fixed and no longer possible.** For example, climbing up above destroyed plane on Swamp Fever will no longer be possible.
 - **Balance changing mods** has been moved to seperate optional collection
 - **Additional Exploit fixes and PvP enhancements** made by TLS Team
@@ -25,6 +26,7 @@
 - [[Hard-Mode] Trick Route Blocker (BETA)](https://steamcommunity.com/sharedfiles/filedetails/?id=2522790870)
 - [[Improved] Headshot Feedback Effect](https://steamcommunity.com/sharedfiles/filedetails/?id=2582265366)
 - [[Improved] Random Object Spawner (BETA)](https://steamcommunity.com/sharedfiles/filedetails/?id=2524562871)
+- [[Improved] Secondary Weapon the Legacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2608563050)
 - [[Support] Random Door Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=2518360781)
 - [[Support] Unclosable Checkpoint Door](https://steamcommunity.com/sharedfiles/filedetails/?id=2517662114)
 - [Alternative UI Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2301244156)
@@ -61,7 +63,7 @@
 - [Autumn Air Blood Harvest Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1099944288)
 - [Air of Dread Sacrifice Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1194182635)
 - [Azure Night - The Last Stand Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2373373116)
-- [Morning - Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921799030)
+- [Dog Day Afternoon Dead Center Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1092270282)
 - [Early Dawn - The Passing Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921825251)
 - [Morning - Dark Carnival Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1921826688)
 - [Purple Haze "Light" - Swamp Fever Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1096927734)
