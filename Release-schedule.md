@@ -24,4 +24,5 @@ Release name | Freeze date | Release date | Internal Codename | Note
 ------------ | ------------- | ------------- | ------------- | -------------
 1 | N/A | August 30, 2021 | N/A | 
 1.1.1 | N/A | September 21, 2021 | N/A | 
+1.2 | N/A | September 26, 2021 | N/A | 
 2 "Competitive Plus!" | September 27, 2021 | October 3, 2021 | Aakashshah | Release schedule now synchronized with Death Reborn
