@@ -140,7 +140,7 @@
 - [Late Afternoon Hard Rain Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1095774138)
 - [Evening - The Parish Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1923072149)
 - [Breaths of Fall - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2404325918)
-- [Rose Sunrise - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435968237)
+- [Frozen Dawn - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435823401)
 - [Skybox Unity Max](https://steamcommunity.com/sharedfiles/filedetails/?id=2593288614)
 
 ### ❌ Removal
