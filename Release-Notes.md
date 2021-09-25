@@ -1,35 +1,34 @@
 # Death Reborn #
 ## Version info ##
-- Version: 5.4.1_hotfix2
-- Release date: September 21, 2021
+- Version: 5.5
+- Release date: September 26, 2021
 - Internal codename: Bakerfranke
 
 ## ✨ **Update Highlight**
-- Reverted to old HUD design
-- Bots will now pickup and deploy incendiary/explosive ammo again
-- ~~Added missing dependency addon to the list~~ Removed both due to conflict issue (Thanks to [PoorPocketsMcNewHold](https://steamcommunity.com/id/P-M_c_N_e_w_h_o_l_d) for reporting this issue)
+**Note: This is the last Minor update of Death Reborn. Starting from September 27, the modpack will freeze and no changes will be made until Death Reborn 6 release.**
+
+- Training Toolbox, the cut training mode for Left 4 Dead 2 TLS update has been added in favor of The Firing Range removal
+- Bot responsiveness and saccade speed has been improved (For upcoming Chaotic Difficulty extension collection)
 
 ## Mod list changes
 ### ➕ Additions
-- [V.O LayerHUD Minimal Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=2351265759)
+- [TrainingToolbox by ReneTM](https://steamcommunity.com/sharedfiles/filedetails/?id=2237332273)
 
 ### ❌ Removal
-- [V.O LayerHUD Standard](https://steamcommunity.com/sharedfiles/filedetails/?id=2240132561)
-- [Remastered L4D1 Colts](https://steamcommunity.com/sharedfiles/filedetails/?id=2251350293)
-- [L4D1 Themed Textures - ihcorochris's Remastered Pistols](https://steamcommunity.com/sharedfiles/filedetails/?id=2251379983)
+- The Firing Range - Left 4 Dead 2 Edition (Removed from Workshop)
 
 # Death Reborn: Competitive Edition
 ## Version Info
-- Version: 1.1.1
+- Version: 1.2
 - Release date: September 20, 2021
 - Internal codename: N/A
 
 ## ✨ **Update Highlight**
-- Reverted to old HUD design
+- Training Toolbox, the cut training mode for Left 4 Dead 2 TLS update has been added in favor of The Firing Range removal
 
 ## Mod list changes
 ### ➕ Additions
-- [V.O LayerHUD Minimal Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=2351265759)
+- [TrainingToolbox by ReneTM](https://steamcommunity.com/sharedfiles/filedetails/?id=2237332273)
 
 ### ❌ Removal
-- [V.O LayerHUD Standard](https://steamcommunity.com/sharedfiles/filedetails/?id=2240132561)
+- The Firing Range - Left 4 Dead 2 Edition (Removed from Workshop)
