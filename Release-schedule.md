@@ -16,7 +16,7 @@ Release name | Freeze date | Release date | Internal Codename | Note
 6 "Dice of Destiny" | September 27, 2021 | October 3, 2021 | Caballo | Release date delayed to Oct 3, 2021 due to quality issue (It was September 19, 2021)<br />Version codenames are now returned<br />New version scheme applied with this release
 6.1 "Corpse Rain" | October 21, 2021 | October 24, 2021 | Caesar | Halloween release<br />As of Death Reborn 6 delay announcement it now become an minor update of Death Reborn 6<br />Starting from this release, gap between freeze and release date shortened to 3 days
 6.2 "TBD" | November 11, 2021 | November 14, 2021 | Caia | Second minor release
-7 "TBD" | December 2, 2021 | December 5, 2021 | Daedalus | Halloween release<br />As of Death Reborn 6 delay announcement it now become an minor update of Death Reborn 6<br />Starting from this release, gap between freeze and release date shortened to 3 days
+7 "TBD" | December 2, 2021 | December 5, 2021 | Daedalus | 
 
 #### Death Reborn: Competitive Edition
 Release name | Freeze date | Release date | Internal Codename | Note
