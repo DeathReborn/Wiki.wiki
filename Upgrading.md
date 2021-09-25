@@ -1,4 +1,4 @@
-Death Reborn has major update for every 1 months. To upgrade Death Reborn to latest release, do the following:
+Death Reborn has update for every 2 weeks. To upgrade Death Reborn to latest release, do the following:
 
 1. Head to [L4D2 Workshop](https://steamcommunity.com/app/550/workshop/) main page.
 2. On the right side, you can see 'Your Files' drop down menu. On that dropdown menu, click on 'Subscribed items'.
