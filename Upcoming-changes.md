@@ -3,8 +3,7 @@
 - **New skyboxes and color correction.** Color correction was optional mod, but now it is no longer optional and included on the modpack by default.
 - **2 New expansion collection of Death Reborn will arrive alongside with this release!** Coming soon...
 - **New headshot effect.** If you kill an infected with headshot, now headshot sound will play with new headshot effects.
-- **New Special Infected textures.** Now it will be more creepier than usual. (Note that not all textures has been replaced since author is working hard on new SI Textures, so more SI textures will be added through several minor updates. Currently L4D2 Boomer/Boomette, L4D2 Smoker, Spitter, Bride Witch textures are not available right now)
-- **Both L4D1(Including Sacrifice Tank model) and L4D2 infected model will be mixed to all campaigns.** It is no longer forced by game anymore! And now we destroyed this meaningless limit.
+- **Addition of Special Infected textures depending on campaign.** For example, in the Hard Rain it will have camouflage Hunter texture.
 - **New death sound(L4D campaigns only) and saferoom sound effects.**
 - **Now alarm cars, doors, items, objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored! This does not work in the addon campaigns.
 - **The Last Stand cut contents are back.**
@@ -73,19 +72,12 @@
 - [Breaths of Fall - Cold Stream Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2404325918)
 - [Frozen Dawn - Fatal Freight Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2435823401)
 - [Skybox Unity Max](https://steamcommunity.com/sharedfiles/filedetails/?id=2593288614)
-- [Urban Parkour (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2359502768)
-- [Decay (L4D2 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2443599734)
-- [Geezer (Jockey)](https://steamcommunity.com/sharedfiles/filedetails/?id=2535067781)
-- [Tyrant (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2574060734)
-- [Rolling Stoner (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2369206123)
-- [Overgrown (L4D1 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2385231044)
-- [Bulldozer (Charger)](https://steamcommunity.com/sharedfiles/filedetails/?id=2484251179)
-- [Ambush (L4D2 Campaigns Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2537166696)
-- [Flash Golem (The Sacrifice Campaign Only)](https://steamcommunity.com/sharedfiles/filedetails/?id=2419679406)
-- [Poison (Witch)](https://steamcommunity.com/sharedfiles/filedetails/?id=2461878963)
-- [RNG L4D1 SI Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2484822104)
-- [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
-
+- [Custom Witcher (MST)](https://steamcommunity.com/sharedfiles/filedetails/?id=2562233322)
+- [Custom Tanks for L4D1 Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=2352771199)
+- [Custom Tanks for L4D2 Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=2353364894)
+- [Custom Hunters for L4D2 Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=2361646813)
+- [Mall Cop Boomer in Dead Center](https://steamcommunity.com/sharedfiles/filedetails/?id=2358868407)
+- [Pajamas Boomers in Mercy Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=2275341897)
 
 ### ❌ Removal
 - [[AWP] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350842169)
