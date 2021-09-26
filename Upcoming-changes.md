@@ -10,13 +10,14 @@
 - **Now alarm cars, doors, items, objects(Currently only applies to some of campaigns) are randomized for each gameplay.** This makes the game more interesting so you can play the same campaign repeatedly without getting bored! This does not work in the addon campaigns.
 - **The Last Stand cut contents are back.**
 - **Crosshair mods are now optional mod and can be selected freely.** You can choose your favorite crosshair in this [collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2596976342).
-- **Rayman's Mutation Mod support is removed.**
+- **Replaced main menu with Urik's Game Menu, due to Olde's Main Menu is not actively being maintained**
 - **Saferoom Door Spam prevention mechanics are changed.** Now door will be stuck after opening instead of door being destroyed, just like usual L4D2 mechanics (After opening the door you cannot close it again)
 - **Now secondary weapon will be dropped upon death.** That means if you've been revived you will only have 1 pistol.
 - **Shortcut exploits are now fixed and no longer possible.** For example, climbing up above destroyed plane on Swamp Fever will no longer be possible.
 - **Balance changing mods** has been moved to seperate optional collection
 - **Additional Exploit fixes and PvP enhancements** made by TLS Team
-- **New loading screen** by SashaDudeRUS
+- **New campaign loading screen** by SashaDudeRUS
+- **Removed several obsolete addons**
 - New weapon animations for some of weapons
 - And more visual changes and fixes
  
@@ -41,7 +42,6 @@
 - [L4D1 Loading Screens - REMAKE 4K (Posters)](https://steamcommunity.com/sharedfiles/filedetails/?id=2249423997)
 - [L4D/2: Creepier Level End Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2294479465)
 - [LEFT 4 DEAD: 2007 Style Death Music](https://steamcommunity.com/sharedfiles/filedetails/?id=2279553080)
-- [Menu UI Update - No Steam Group Servers, Alternate Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295588673)
 - [Melee Crosshair Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=2208385250)
 - [No Cheap Water](https://steamcommunity.com/sharedfiles/filedetails/?id=2575878115)
 - [Police Riot Zombies ( FIX )](https://steamcommunity.com/sharedfiles/filedetails/?id=2248228924)
@@ -50,6 +50,8 @@
 - [Reshaded: Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=2358230168)
 - [Reshaded: Items](https://steamcommunity.com/sharedfiles/filedetails/?id=2535571414)
 - [Reshaded: CSS Guns](https://steamcommunity.com/sharedfiles/filedetails/?id=2289996736)
+- [Urik Game Menu with Rayman's Mutation Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=198414240)
+- [Urik InGame Menu Supplement for Mutation Mod version](https://steamcommunity.com/sharedfiles/filedetails/?id=1122605376)
 - [The Last Stand Big Reward Sound Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2246218922)
 - [TLS Community Update Testing Initiative](https://steamcommunity.com/sharedfiles/filedetails/?id=1959405608)
 - [Tactical Shotgun on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2303303718)
@@ -90,6 +92,7 @@
 - [[OBSOLETE] Gascan Physics Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2431009305)
 - [[Scout] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350852600)
 - [A-10 Thunderbolt](https://steamcommunity.com/sharedfiles/filedetails/?id=515745167)
+- [Blood Engine Max Load HD | Spinner](https://steamcommunity.com/sharedfiles/filedetails/?id=2532473630)
 - [Bullet (Shell Casing) | FX - Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2324346358)
 - [Cold Stream Zombat Restored](https://steamcommunity.com/sharedfiles/filedetails/?id=2426699277)
 - [Distinct Ammo Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=1347619094)
@@ -106,10 +109,13 @@
 - [Pipebomb RNG addon (requires base mod!)](https://steamcommunity.com/sharedfiles/filedetails/?id=567113162)
 - [Pain Pills Reborn : RNG Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=567788115)
 - [Saferoom door spam protection](https://steamcommunity.com/sharedfiles/filedetails/?id=2505384230)
+- [Scavenge Single Player Mutation](https://steamcommunity.com/sharedfiles/filedetails/?id=2313069969)
 - [Survivor Ragdolls (Global)](https://steamcommunity.com/sharedfiles/filedetails/?id=1932686022)
 - [Tank_Traincar Normal Map Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2484635385)
+- [Team Lobby Fixes](https://steamcommunity.com/sharedfiles/filedetails/?id=2436059867)
 - [The Last Stand Tank Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2246062619)
 - [The Last Stand Tank Theme Alternate Version](https://steamcommunity.com/sharedfiles/filedetails/?id=2246069155)
+- [Versus Single With Bots](https://steamcommunity.com/sharedfiles/filedetails/?id=675686554)
 
 # Death Reborn: Competitive Edition 2 "Competitive Plus!"
 ## Mod list changes
@@ -126,6 +132,7 @@
 - [Reshaded: Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=2358230168)
 - [Reshaded: Items](https://steamcommunity.com/sharedfiles/filedetails/?id=2535571414)
 - [Reshaded: CSS Guns](https://steamcommunity.com/sharedfiles/filedetails/?id=2289996736)
+- [Urik Game Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=121272536)
 - [Unknown Illness - No Mercy Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2401722634)
 - [Serene Lazuli - Crash Course Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=2410219001)
 - [Ultra Blue - Death Toll Color Correction](https://steamcommunity.com/sharedfiles/filedetails/?id=1941730693)
@@ -144,4 +151,5 @@
 - [Skybox Unity Max](https://steamcommunity.com/sharedfiles/filedetails/?id=2593288614)
 
 ### ❌ Removal
+- [Menu UI Update - No Steam Group Servers, Alternate Addon Browser](https://steamcommunity.com/sharedfiles/filedetails/?id=1295588673)
 - [Low video settings missing skybox fix](https://steamcommunity.com/sharedfiles/filedetails/?id=759399233)
