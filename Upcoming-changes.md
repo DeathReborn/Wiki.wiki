@@ -18,6 +18,7 @@
 - **Additional Exploit fixes and PvP enhancements** made by TLS Team
 - **New campaign loading screen** by SashaDudeRUS
 - **Removed several obsolete addons**
+- **Now most animations has been changed into L4D1+L4D2 Style to resolve inconsistent animations issue**
 - New weapon animations for some of weapons
 - And more visual changes and fixes
  
@@ -85,6 +86,18 @@
 - [Poison (Witch)](https://steamcommunity.com/sharedfiles/filedetails/?id=2461878963)
 - [RNG L4D1 SI Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2484822104)
 - [RNG Tank Model Vscript](https://steamcommunity.com/sharedfiles/filedetails/?id=2483904857)
+- [Dual Pistols on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2301224081)
+- [Magnum Pistol on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2301348512)
+- [SMG on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2302522079)
+- [Silenced SMG on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2302590062)
+- [Chrome Shotgun on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2302673836)
+- [Pump Shotgun on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2302693848)
+- [M-16 Assault Rifle on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2304806257)
+- [Combat Rifle on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2305257770)
+- [AK-47 on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2305368247)
+- [Hunting Rifle on 'L4D 1+2' Inter's Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2308046372)
+- [Defibrillator on 'L4D 1+2' Animations Remix](https://steamcommunity.com/sharedfiles/filedetails/?id=2308467160)
+
 
 ### ❌ Removal
 - [[AWP] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350842169)
@@ -116,6 +129,16 @@
 - [The Last Stand Tank Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2246062619)
 - [The Last Stand Tank Theme Alternate Version](https://steamcommunity.com/sharedfiles/filedetails/?id=2246069155)
 - [Versus Single With Bots](https://steamcommunity.com/sharedfiles/filedetails/?id=675686554)
+- [Slighty Adjusted Default AK-47 Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2469314272)
+- [Silenced SMG/Mac10 Reanimation](https://steamcommunity.com/sharedfiles/filedetails/?id=2481371934)
+- [Pump Shotgun Reanimation](https://steamcommunity.com/sharedfiles/filedetails/?id=2245837056)
+- [Chrome Shotgun Reanimation](https://steamcommunity.com/sharedfiles/filedetails/?id=2244146239)
+- [Default Deagle Reanimation [Updated]](https://steamcommunity.com/sharedfiles/filedetails/?id=2166102307)
+- [Default Pistol/Duals Reanimation [Updated]](https://steamcommunity.com/sharedfiles/filedetails/?id=2011666547)
+- [Slighty Adjusted Default M16 Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2482384151)
+- [True L4D2 Style Hunting Rifle Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2485406791)
+- [Slighty Adjusted Default Desert Rifle (FN SCAR) Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2544871849)
+- [Defibrillator Animation Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=1278427574)
 
 # Death Reborn: Competitive Edition 2 "Competitive Plus!"
 ## Mod list changes
