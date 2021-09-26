@@ -30,6 +30,7 @@
 - [[Support] Random Door Controller](https://steamcommunity.com/sharedfiles/filedetails/?id=2518360781)
 - [[Support] Unclosable Checkpoint Door](https://steamcommunity.com/sharedfiles/filedetails/?id=2517662114)
 - [Alternative UI Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2301244156)
+- [Black Mesa perimeter alarm](https://steamcommunity.com/sharedfiles/filedetails/?id=165995539)
 - [Defibbable Survivor Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=2479851135)
 - [Definitive L4D1 Arms Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2185514655)
 - [Enhanced Blood Splatter Overlay](https://steamcommunity.com/sharedfiles/filedetails/?id=710194284)
@@ -121,6 +122,7 @@
 ## Mod list changes
 ### ➕ Additions
 - [Alternative UI Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2301244156)
+- [Black Mesa perimeter alarm](https://steamcommunity.com/sharedfiles/filedetails/?id=165995539)
 - [Cinematic Lighting Effects](https://steamcommunity.com/sharedfiles/filedetails/?id=139883646)
 - [Definitive L4D1 Arms Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2185514655)
 - [Enhanced Blood Splatter Overlay](https://steamcommunity.com/sharedfiles/filedetails/?id=710194284)
