@@ -17,7 +17,7 @@
 - **Additional Exploit fixes and PvP enhancements** made by TLS Team
 - **New campaign loading screen** by SashaDudeRUS
 - **Removed several obsolete addons**
-- **Now most animations has been changed into L4D1+L4D2 Style to resolve inconsistent animations issue**
+- **Now weapon animation uses the vanilla one, but some of animations are slightly modified.**
 - New weapon animations for some of weapons
 - And more visual changes and fixes
  
