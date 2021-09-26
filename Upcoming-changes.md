@@ -77,7 +77,6 @@
 - [Custom Tanks for L4D2 Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=2353364894)
 - [Custom Hunters for L4D2 Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=2361646813)
 - [Mall Cop Boomer in Dead Center](https://steamcommunity.com/sharedfiles/filedetails/?id=2358868407)
-- [Pajamas Boomers in Mercy Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=2275341897)
 
 ### ❌ Removal
 - [[AWP] 2x damage 10-round script (TLS)](https://steamcommunity.com/sharedfiles/filedetails/?id=2350842169)
