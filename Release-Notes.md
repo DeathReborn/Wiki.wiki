@@ -5,7 +5,7 @@
 - Internal codename: Bakerfranke
 
 ## ✨ **Update Highlight**
-**Note: This is the last Minor update of Death Reborn. Starting from September 27, the modpack will freeze and no changes will be made until Death Reborn 6 release.**
+**Note: This is the last Minor update of Death Reborn.**
 
 - Training Toolbox, the cut training mode for Left 4 Dead 2 TLS update has been added in favor of The Firing Range removal
 - Bot responsiveness and saccade speed has been improved (For upcoming Chaotic Difficulty extension collection)
